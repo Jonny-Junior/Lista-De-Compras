@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Compras Automática</title>
+
+    <!--Font Awesome--> 
+    <link rel = "stylesheet" href = "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+    <div class="container">
+        <h1><i class = "fa-solid fa-address-book"></i> Lista De Compras</h1>
+        <div class="input-area">
+            <input type = "text" id = "compra" placeholder = "Digite Uma Compra Para Adicionar à Lista">
+            <button class = "add" onclick  = "adicionar()"><i class = "fa fa-plus"></i></button>
+        </div>
+        <ul id="saida"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

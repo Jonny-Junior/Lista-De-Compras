@@ -1,0 +1,158 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fundo */
+body {
+    background: linear-gradient(135deg, #76a8ff, #9cd2ff);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container */
+.container {
+    background: #fff;
+    padding: 25px;
+    width: 420px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    animation: fadeIn 0.4s ease;
+}
+
+/* Título */
+.container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.container h1 i {
+    margin-right: 10px;
+}
+
+/* Área do input */
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #76a8ff;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.input-area input:focus {
+    border-color: #4c87ff;
+}
+
+.add {
+    padding: 12px 18px;
+    background: #4c87ff;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-size: 18px;
+}
+
+.add:hover {
+    background: #2e63d0;
+}
+
+/* Lista */
+#saida {
+    list-style: none;
+    margin-top: 20px;
+}
+
+#saida li {
+    background: #f1f3f5;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: slide 0.3s ease;
+}
+
+/* Texto dos itens */
+#saida li span {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Estilo quando estiver marcado como comprado */
+.comprado {
+    background: #d7ffd9 !important;
+    text-decoration: line-through;
+    color: #2d7a2f;
+    opacity: 0.8;
+}
+
+/* Botões dentro dos itens */
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* Botão de marcar/desmarcar */
+.actions .done {
+    background: #4caf50;
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    transition: 0.2s;
+    font-size: 16px;
+}
+
+.actions .done:hover {
+    background: #3c8c40;
+}
+
+/* Botão de remover */
+.actions .remove {
+    background: #e53935;
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    transition: 0.2s;
+    font-size: 16px;
+}
+
+.actions .remove:hover {
+    background: #c62828;
+}
+
+/* Animações */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slide {
+    from { opacity: 0; transform: translateX(-10px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+/* Responsivo */
+@media (max-width: 450px) {
+    .container {
+        width: 90%;
+    }
+}
